@@ -22,5 +22,5 @@ exit
 
 ssh root@$1 'bash -s' < docker.sh &&
 
-echo 'docker installed ***************' &&
+echo 'docker installed ***************'
 

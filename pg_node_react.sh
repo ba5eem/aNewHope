@@ -1,27 +1,27 @@
 #!/bin/bash
 
-#In order to set up a full-stack application using PostgreSQL, Node.js 
-with Express, and React, you can follow this bash script. Make sure you 
-have Homebrew installed before running this script. If not, visit 
-https://brew.sh and follow the instructions.
-
+# In order to set up a full-stack application using PostgreSQL, Node.js
+# with Express, and React, you can follow this bash script. Make sure you
+# have Homebrew installed before running this script. If not, visit
+# https://brew.sh and follow the instructions.
+#
 # Save the file and make it executable with the following command:
 # $ chmod +x setup.sh
-
+#
 # Run the script with
 # $ ./setup.sh
-
-# Once the script completes, you can start your Express server and React 
-app in two separate terminals:
-
+#
+# Once the script completes, you can start your Express server and React
+# app in two separate terminals:
+#
 # For the server, navigate to the fullstack_app/server directory and run:
 # $ node index.js
-# For the React app, navigate to the fullstack_app/client directory and 
-run:
+# For the React app, navigate to the fullstack_app/client directory and
+# run:
 # $ npm start
-
-# Your React app will be available at http://localhost:3000, and it will 
-display the server time obtained from the Express server.
+#
+# Your React app will be available at http://localhost:3000, and it will
+# display the server time obtained from the Express server.
 
 
 # Install PostgreSQL

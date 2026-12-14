@@ -3,11 +3,11 @@
 
 # reverse proxy for a Jupyter Notebook server running in Docker
 
-# Replace /path/to/notebooks with the path to your Jupyter Notebook files, yourdomain.com with your domain name, /path/to/ssl/certificate with the path to your SSL certificate and key 
-files, and /path/to/reverse_proxy with the path to your reverse proxy directory.
-
-# After saving this script to a file and making it executable with chmod +x script.sh, you can run it with ./script.sh to automatically set up your reverse proxy for your Jupyter Notebook 
-server running in Docker.
+# Replace /path/to/notebooks with the path to your Jupyter Notebook files, yourdomain.com with your domain name, /path/to/ssl/certificate with the path to your SSL certificate and key
+# files, and /path/to/reverse_proxy with the path to your reverse proxy directory.
+#
+# After saving this script to a file and making it executable with chmod +x script.sh, you can run it with ./script.sh to automatically set up your reverse proxy for your Jupyter Notebook
+# server running in Docker.
 
 # Install Docker and Docker Compose
 sudo apt-get update

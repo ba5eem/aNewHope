@@ -1,7 +1,7 @@
 #!/bin/bash
 
-#This script first pulls the Selkies-gstreamer image from Docker Hub and then runs the container in the background. It waits for 5 seconds to allow the Selkies-gstreamer server to start. 
-Then, it starts MATLAB in non-interactive mode and runs the code to measure the FPS of the Selkies-gstreamer demo. Finally, it stops the video acquisition and exits MATLAB.
+# This script first pulls the Selkies-gstreamer image from Docker Hub and then runs the container in the background. It waits for 5 seconds to allow the Selkies-gstreamer server to start.
+# Then, it starts MATLAB in non-interactive mode and runs the code to measure the FPS of the Selkies-gstreamer demo. Finally, it stops the video acquisition and exits MATLAB.
 
 
 

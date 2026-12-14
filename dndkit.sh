@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# This script will create a new React app called dndkit-demo, install the necessary dependencies for React DnDKit, create the App component file, update the index.js file to render the App 
-component, and start the development server. To run the script, save it to a file (e.g., dndkit.sh), make it executable (chmod +x dndkit.sh), and then run it (./dndkit.sh).
+# This script will create a new React app called dndkit-demo, install the necessary dependencies for React DnDKit, create the App component file, update the index.js file to render the App
+# component, and start the development server. To run the script, save it to a file (e.g., dndkit.sh), make it executable (chmod +x dndkit.sh), and then run it (./dndkit.sh).
 
 # Install Node.js and create a new React app
 curl -sL https://deb.nodesource.com/setup_16.x | sudo -E bash -
